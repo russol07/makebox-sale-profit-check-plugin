@@ -28,6 +28,8 @@ A listing with sizes or other options has several prices. One line per option, o
 - **Hardly earns:** profit under the amount the seller named. If they named none, only show the figures.
 - Do not say that a sale will bring more orders. To help them decide, give one honest figure: how many sales at the lower profit bring the same money as one or ten sales now.
 
+If the seller asks you to guess a cost, do not. Show what is left after Etsy fees, before costs, and ask for the cost. Do not put an example cost in its place.
+
 ## Answer
 
 One sentence: how many listings keep a profit at this discount and how many do not. Then a table: listing, price now, sale price, Etsy fees, cost, profit now, profit in the sale. Then show the result in [the window](../../references/window.md) if this app can.

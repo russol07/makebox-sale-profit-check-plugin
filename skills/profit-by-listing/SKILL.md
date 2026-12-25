@@ -19,6 +19,8 @@ List up to ten products without a cost and ask for them in one go. Never fill on
 
 To save costs: show SKU, title and new cost, ask for a yes, then `set_unit_cost` for each SKU. It is saved in MakeBox in US dollars and nothing goes to Etsy. If the answer says that a recipe or purchases set the cost, repeat that. No SKU on the listing: it cannot be saved here; keep it in the table.
 
+If the seller asks you to guess a cost, do not. Show what is left after Etsy fees, before costs, and ask for the cost. Do not put an example cost in its place.
+
 ## Answer
 
 One sentence: how many listings have a cost, and where the least profit is. A table, lowest first: listing, price, Etsy fees, cost, profit, margin. Then show the result in [the window](../../references/window.md) if this app can.
