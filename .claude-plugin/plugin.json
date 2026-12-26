@@ -1,7 +1,7 @@
 {
   "name": "makebox-sale-profit-check",
   "displayName": "Sale & Profit Check for Etsy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check your profit before you run an Etsy sale. Enter a discount and see what each listing earns after Etsy fees and your costs, which ones would lose money, and how far you can go.",
   "author": {
     "name": "MakeBox AI",

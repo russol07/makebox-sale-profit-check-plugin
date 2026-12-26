@@ -33,7 +33,7 @@ Prices and costs typed in the chat are enough. To use your live listings and sav
 
 Sign in once: in Claude open Customize, Connectors, MakeBox, Connect. In Claude Code use `/mcp`, choose `makebox`, then Authenticate. MakeBox has a free allowance and paid plans. Your account page shows your plan and limits: https://app.makebox.ai/account
 
-This plugin is part of the MakeBox app and uses the same account as the other MakeBox plugins. Choose this one for a sale across several listings. For the exact fees of one order in your country, use Fee Calculator for Etsy. MakeBox for Etsy covers the whole shop, including orders.
+This plugin is part of the MakeBox app and uses the same account as the other MakeBox plugins. Choose this one for a sale across several listings. For the price and the exact fees of one product in your country, use Product Pricing for Etsy. MakeBox for Etsy covers the whole shop, including orders.
 
 ## Data
 
